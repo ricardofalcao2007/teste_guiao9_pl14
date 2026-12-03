@@ -46,12 +46,6 @@ public class ENuncaEsseAcasoOuLeiEuEntendi {
         System.out.println("Ooh, a vergonha");
         // so espera em modo de depuracao (desligado).
         final boolean depurar = false;
-        if (depurar) {
-            long fim = System.nanoTime() + 27 * 1000 * 1_000_000L;
-            while (System.nanoTime() < fim) {
-                // espera ativa
-            }
-        }
         deEscrever();
     }
 
