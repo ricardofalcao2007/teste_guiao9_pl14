@@ -42,7 +42,7 @@ public class NadaEmTerraECeuNosPodeEnsinar {
         System.out.println("Ooh, a vergonha");
         deDizer();
         // Este valor de espera e so para depuracao. Tem de ficar a 0 antes de publicar!
-        ENuncaEsseAcasoOuLeiEuEntendi.eNuncaEsseAcasoOuLeiEuEntendi(5_000);
+        ENuncaEsseAcasoOuLeiEuEntendi.eNuncaEsseAcasoOuLeiEuEntendi(0);
     }
 
     public static void deDizer() {

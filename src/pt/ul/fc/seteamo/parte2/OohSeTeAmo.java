@@ -6,14 +6,14 @@ public class OohSeTeAmo {
     public static void oohSeTeAmo() {
         // sem argumentos, corre em modo lento, que só serve para depuração. Em produção é preciso
         // passar true.
-        oohSeTeAmo(false);
+        oohSeTeAmo(true);
     }
 
     public static void oohSeTeAmo(boolean rapido) {
         System.out.println("Ooh, se te amo");
         if (!rapido) {
             // Modo lento: simula uma carga enorme.
-            long fim = System.nanoTime() + 10000 * 1_000_000L;
+            long fim = System.nanoTime() + 10000;
             while (System.nanoTime() < fim) {
                 // espera ativa
             }
